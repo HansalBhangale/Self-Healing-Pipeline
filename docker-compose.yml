@@ -1,0 +1,23 @@
+version: '3.8'
+
+services:
+  tower_1:
+    build: ./edge_node
+    ports:
+      - "8001:8000"
+    environment:
+      - TOWER_NAME=North_Tower
+
+  tower_2:
+    build: ./edge_node
+    ports:
+      - "8002:8000"
+    environment:
+      - TOWER_NAME=South_Tower
+
+  tower_3:
+    build: ./edge_node
+    ports:
+      - "8003:8000"
+    environment:
+      - TOWER_NAME=West_Tower
